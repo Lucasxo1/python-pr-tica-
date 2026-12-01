@@ -1,0 +1,36 @@
+class Veiculo():
+    def __init__(self,nome, modelo, ano, valor):
+        self.nome=nome
+        self.modelo=modelo
+        self.ano=ano
+        self.valor=valor
+    def imposto(self):
+        return self.valor*0.04
+    def __str__(self):
+        return f"o nome do carro é {self.nome}, o modelo é {self.modelo} e o ano é {self.ano}"
+class Carro(Veiculo):
+    def __init__(self, nome, modelo, ano, valor, portas):
+        self.portas=portas
+        super().__init__(nome, modelo, ano, valor)
+    def imposto(self):
+        if self.portas>=4:
+            return self.valor*0.04+200
+        else:
+            return super().imposto()
+    def __str__(self):
+        return super().__str__()
+class Moto(Veiculo):
+    def __init__(self,nome, modelo, ano, valor, cilindrada):
+        self.cilindrada=cilindrada
+        super().__init__(nome,modelo, ano, valor)
+    def imposto(self):
+        return self.valor*0.02
+    def __str__(self):
+        return super().__str__()
+
+c1=Carro("uno", "fiat", 2015, 24000, 3)
+m1=Moto("cg", "honda", 2016, 12000, 160)
+print(m1)
+print(c1)
+print(c1.imposto())
+print(m1.imposto())
