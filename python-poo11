@@ -1,0 +1,15 @@
+class Biblioteca():
+    def __init__(self):
+        self.__livros=[]
+    @property
+    def livros(self):
+        return self.__livros
+    def adicionar_livro(self,livro):
+        self.__livros.append(livro)
+    def remover_livro(self,livro):
+        self.__livros.remove(livro)
+    def __str__(self):
+        return f"Livros {self.__livros}"
+livro1=Biblioteca()
+livro1.adicionar_livro("O Senhor dos Anéis")
+print(livro1)
