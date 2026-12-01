@@ -1,0 +1,24 @@
+class Volume():
+    def __init__(self):
+        self.volume=50
+    def aumentar(self):
+        if self.volume>=100:
+            return "não é possivel"
+        else:
+            self.volume+=10
+            return f"{self.volume}"
+    def dimunui(self):
+        if self.volume - 10 < 0:
+            return "não é possível"
+        else:
+            self.volume -= 10
+    def mostrar(self):
+        return self.volume
+    def __str__(self):
+        return f"{self.volume}"
+
+v1=Volume()
+v1.aumentar()
+v1.aumentar()
+v1.aumentar()
+print(v1)
