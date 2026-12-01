@@ -1,0 +1,27 @@
+class Cofre():
+    def __init__(self,senha):
+        self.__senha=senha
+        self.__dinheiro=0
+    @property
+    def dinheiro(self):
+        return self.__dinheiro
+    @property
+    def senha(self):
+        return self.__senha
+    def depositar(self,valor):
+        if valor>0:
+            self.__dinheiro+=valor
+        else:
+            return "erro"
+    def consultar(self,senha):
+        if senha==self.__senha:
+            return self.__dinheiro
+        else:
+            return "erro"
+    def __str__(self):
+        return f"Dinheiro: {self.__dinheiro}"
+
+cont1=Cofre("1234")
+cont1.depositar(100)
+print(cont1.consultar("1234"))
+print(cont1)
