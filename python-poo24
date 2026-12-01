@@ -1,0 +1,20 @@
+class Celular():
+    def __init__(self, marca):
+        self.marca=marca
+        self.bateria=100
+    def usar(self):
+        self.bateria-=10
+    def carregar(self):
+        self.bateria+=10
+    def ver_bateria(self):
+        return self.bateria
+    def __str__(self):
+        return f"{self.marca}, {self.bateria}"
+
+c1=Celular("Android")
+c1.usar()
+c1.usar()
+c1.usar()
+c1.usar()
+c1.carregar()
+print(c1)
