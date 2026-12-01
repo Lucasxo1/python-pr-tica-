@@ -1,0 +1,36 @@
+class Sistema_produtos():
+    def __init__(self):
+        self.produto=""
+        self.marca=""
+        self.estoque=0
+        self.valor=0
+        self.qtd=0
+        self.atual=0
+    def info(self):
+        return f"o {self.produto} da marca {self.marca} tá no valor de {self.valor} e o estoque atual de {self.estoque} "
+    def vender(self):
+        if self.estoque>=self.qtd:
+            self.estoque=self.estoque-self.qtd
+        else:
+            return "não foi possivel realizar"
+        return self.estoque
+    def repor(self):
+        self.estoque=self.estoque+self.qtd
+        return self.estoque
+
+prod1=Sistema_produtos()
+prod1.produto=input("DIGITE prod: ")
+prod1.marca=input("digite marca: ")
+prod1.estoque=int(input("DIGITE estoque: "))
+prod1.valor=float(input("digite valor: "))
+prod1.qtd=int(input("digite a quant: "))
+op=int(input("oq vc quer"))
+if op==1:
+    print(prod1.vender())
+elif op==2:
+    print(prod1.repor())
+else:
+    print("não encontrado")
+
+
+print(prod1.info())
