@@ -1,0 +1,21 @@
+class Livro():
+    def __init__(self,titulo):
+        self.__titulo=titulo
+        self.__disp=True
+    @property
+    def titulo(self):
+        return self.__titulo
+    @property
+    def disponivel(self):
+        return self.__disp
+    def emprestar(self):
+        self.__disp=False
+        return self.__disp
+    def devolver(self):
+        self.__disp=True
+        return self.__disp
+
+liv=Livro("O Pequeno Príncipe")
+liv.emprestar()
+print(liv.titulo)
+print(liv.disponivel)
