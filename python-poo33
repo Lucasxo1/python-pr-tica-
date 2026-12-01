@@ -1,0 +1,27 @@
+class Filmes():
+    def __init__(self):
+        self.nome=[]
+
+    def adicionar(self, n):
+        self.nome.append(n)
+    def remove(self, n):
+        self.nome.remove(n)
+    def buscar(self, n):
+        if n in self.nome:
+            return "filme encontrado"
+        else:
+            return "erro, não encontrado"
+    def quantidade(self):
+        len(self.nome)
+        return f"{len(self.nome)}"
+    def __str__(self):
+        return f"a lista dos filme {self.nome}, e a quantidade encontrada foi {len(self.nome)}"
+
+lista1=Filmes()
+lista1.adicionar("eithaa")
+lista1.adicionar("eitchaaa")
+lista1.adicionar("eitaaaa2")
+lista1.buscar("eithaa")
+lista1.quantidade()
+print(lista1.buscar("eitha"))
+print(lista1)
