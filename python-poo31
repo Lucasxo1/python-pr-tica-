@@ -1,0 +1,19 @@
+class Sistema():
+    def __init__(self):
+        self.produtos=[]
+    def adicionar(self, n, p):
+        self.produtos.append([n, p])
+    def remover(self, n, p):
+        if n in self.produtos:
+            self.produtos.remove([n, p])
+    def atualizar(self):
+        return f"{self.produtos}"
+    def __str__(self):
+        return f"os produtos são {self.produtos}"
+
+p1=Sistema()
+p1.adicionar("eita", 3)
+p1.adicionar("eitaA", 3)
+p1.adicionar("eitaAA", 3)
+p1.remover("eita", 3)
+print(p1)
