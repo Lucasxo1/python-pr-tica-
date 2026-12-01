@@ -1,0 +1,18 @@
+class Carro():
+    def mov(self):
+        return "andando carro"
+class Moto():
+    def mov(self):
+        return "andando de moto"
+class Aviao():
+    def mov(self):
+        return "andado de aviao"
+c1=Carro()
+m1=Moto()
+a1=Aviao()
+lista=[]
+lista.append(a1.mov())
+lista.append(c1.mov())
+lista.append(m1.mov())
+for i in lista:
+    print(i)
