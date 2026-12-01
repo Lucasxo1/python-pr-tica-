@@ -1,0 +1,19 @@
+class Cofre():
+    def __init__(self):
+        self.dinheiro=0
+    def depositar(self, a):
+        self.dinheiro+=a
+    def retirar(self, a):
+        if a>self.dinheiro:
+            return "erro"
+        else:
+            self.dinheiro-=a
+    def mostrar(self):
+        return f"{self.dinheiro}"
+    def __str__(self):
+        return f"{self.dinheiro}"
+
+conta1=Cofre()
+conta1.depositar(30)
+conta1.depositar(20)
+print(conta1)
