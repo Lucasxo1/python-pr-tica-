@@ -1,0 +1,43 @@
+def soma(a, b):
+    return a +b
+def sub(a, b):
+    return a-b
+def mult(a, b):
+    return a*b
+def div(a, b):
+    return a / b
+lista=[]
+print("1-soma")
+print("2-subtração")
+print("3-multiplicação")
+print("4-divisão")
+op = int(input("Escolha uma opção: "))
+while op !=0:
+    valor1=float(input("Digite um número: "))
+    valor2=float(input("Digite outro: "))
+    match op:
+        case 1:
+            resultado = soma(valor1, valor2)
+        case 2:
+            resultado = sub(valor1, valor2)
+        case 3:
+            resultado=mult(valor1, valor2)
+        case 4:
+            resultado=div(valor1, valor2)
+        case _:
+            print("sem resultado ")
+            continue
+
+    print(resultado)
+    lista.append(resultado)
+    op = int(input("Digite se vc quer outra opção (zero para finalizar.): "))
+maior=lista[0]
+menor=lista[0]
+for resultado in lista:
+    if resultado>maior:
+        maior=resultado
+    if resultado<menor:
+        menor = resultado
+
+print(f"o maior número da lista foi {maior}")
+print(f"o menor número da lista foi {menor}")
