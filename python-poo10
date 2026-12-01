@@ -1,0 +1,19 @@
+class Investimento():
+    def __init__(self):
+        self.__saldo=0
+    @property
+    def ver(self):
+        return self.__saldo
+    def deposito(self, valor):
+        if valor >0:
+            self.__saldo+=valor
+        else:
+            return "erro"
+    def render(self):
+        self.__saldo=self.__saldo+(self.__saldo*0.05)
+    def __str__(self):
+        return f"o valor do investimento {self.__saldo}"
+
+p1=Investimento()
+p1.deposito(float(input("Digite um valor: ")))
+print(p1)
