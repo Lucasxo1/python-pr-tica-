@@ -1,0 +1,25 @@
+class Conta_bancaria():
+    def __init__(self,titular, saldo):
+        self.__titular = titular
+        self.__saldo = saldo
+    @property
+    def saldo(self):
+        return self.__saldo
+    def depositar(self, valor):
+        if valor > 0:
+            self.__saldo += valor
+            print(f'Depósito de R${valor} realizado com sucesso!')
+        else:
+            print('Valor inválido para depósito.')
+    def sacar(self, valor):
+        if valor > 0 and valor <= self.__saldo:
+            self.__saldo -= valor
+            print(f'Saque de R${valor} realizado com sucesso!')
+        else:
+            print('Saldo insuficiente ou valor inválido para saque.')
+    def __str__(self):
+        return f'Titular: {self.__titular}, Saldo: R${self.__saldo}'
+
+p1=Conta_bancaria('João', 1000)
+p1.depositar(500)
+print(p1)
