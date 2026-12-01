@@ -1,0 +1,16 @@
+class Clientescomum():
+    def calcular_desconto(self, valor):
+        return valor
+class Clientevip():
+    def calcular_desconto(self, valor):
+        return valor-(valor*0.15)
+class Clientepremium():
+    def calcular_desconto(self, valor):
+        return valor-(valor*0.25)
+
+p1=Clientescomum()
+p2=Clientevip()
+p3=Clientepremium()
+lista=[p1,p2,p3]
+for i in lista:
+    print(i.calcular_desconto(200))
