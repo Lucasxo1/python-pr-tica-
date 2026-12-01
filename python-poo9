@@ -1,0 +1,22 @@
+class Boletim():
+    def __init__(self):
+        self.__notas=[]
+    @property
+    def consultar(self):
+        return self.__notas
+    def adicionar(self, a):
+        self.__notas.append(a)
+    def calcular_media(self, a):
+        a=sum(self.__notas)/len(self.__notas)
+        if a>0 and a<=10:
+            return a
+        else:
+            return "erro"
+    def __str__(self):
+        return f"a sua media é {sum(self.__notas)/len(self.__notas)}"
+
+p1=Boletim()
+p1.adicionar(10)
+p1.adicionar(7)
+p1.adicionar(6)
+print(p1)
