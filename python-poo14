@@ -1,0 +1,16 @@
+class Ar_condicionado():
+    def __init__(self):
+        self.__temperatura = 20
+    @property
+    def temperatura(self):
+        return self.__temperatura
+    def aumentar_temperatura(self):
+        if self.__temperatura < 30:
+            self.__temperatura += 1
+    def diminuir_temperatura(self):
+        if self.__temperatura > 16:
+            self.__temperatura -= 1
+
+ar1=Ar_condicionado()
+ar1.diminuir_temperatura()
+print(ar1.temperatura)
