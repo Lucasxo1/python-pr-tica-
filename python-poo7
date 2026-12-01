@@ -1,0 +1,16 @@
+class Quadrado():
+    def calculo_area(self,a):
+        return a*a
+class Retangulo():
+    def calculo_area(self,a,b):
+        return b *a
+class Tringulo():
+    def calculo_area(self,a,b):
+        return (b*a)/2
+
+q=Quadrado()
+r=Retangulo()
+t=Tringulo()
+print(q.calculo_area(5))
+print(r.calculo_area(2, 5))
+print(t.calculo_area(2, 5))
