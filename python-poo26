@@ -1,0 +1,15 @@
+class Ingresso():
+    def __init__(self, evento, preco, quant):
+        self.evento=evento
+        self.preco=preco
+        self.quant=quant
+    def calcular(self):
+        self.preco*self.quant
+        return {self.preco*self.quant}
+    def alterar(self, a):
+        self.quant=a
+    def __str__(self):
+        return f"{self.evento}, {self.preco}, {self.quant}"
+
+ing=Ingresso("a", 18, 2)
+print(ing)
