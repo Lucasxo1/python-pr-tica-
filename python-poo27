@@ -1,0 +1,19 @@
+class Semaforo():
+    def __init__(self):
+        self.modelo="vermelho"
+    def mudar(self, a):
+        self.modelo=a
+    def verificar(self):
+        if self.modelo== "vermelho":
+            return "pare"
+        elif self.modelo=="amarelo":
+            return "atenção"
+        elif self.modelo=="verde":
+            return "ande"
+        else:
+            return "cor invalida"
+    def __str__(self):
+        return f"{self.modelo}"
+
+sit=Semaforo()
+print(sit.verificar())
