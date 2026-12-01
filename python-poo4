@@ -1,0 +1,16 @@
+class Entrega_normal():
+    def calcular_frete(self, valor):
+        return valor+15
+class EntregaExpressa():
+    def calcular_frete(self, valor):
+        return valor+30
+class Retirada():
+    def calcular_frete(self, valor):
+        return valor
+
+normal=Entrega_normal()
+expresso=EntregaExpressa()
+retira=Retirada()
+lista=[normal, expresso, retira]
+for i in lista:
+    print(i.calcular_frete(30))
