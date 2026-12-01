@@ -1,0 +1,17 @@
+class Porta():
+    def __init__(self, cor):
+        self.cor=cor
+        self.porta=False
+    def abrir(self):
+        self.porta=False
+    def fechar(self):
+        self.porta=True
+    def verificar(self):
+        return self.porta
+    def __str__(self):
+        return f"a porta ta {self.porta}"
+
+p1=Porta("azul")
+p1.fechar()
+p1.fechar()
+print(p1)
