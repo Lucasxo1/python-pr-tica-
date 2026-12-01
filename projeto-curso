@@ -1,0 +1,48 @@
+class Pessoa():
+    def __init__(self, nome,idade):
+        self.nome=nome
+        self.idade=idade
+
+    def info(self):
+        return f"seu nome é {self.nome} e a sua idade {self.idade}"
+    
+class Conta_bancaria():
+    def __init__(self, saldo):
+        self.saldo=saldo
+
+    def depositar(self, valor):
+        self.saldo=self.saldo+valor
+        return f"você depositou {valor}, seu saldo é {self.saldo}"
+    
+    def sacar(self, valor):
+        if valor>self.saldo:
+            return "indisponivel"
+        else:
+            self.saldo=self.saldo-valor
+            return f"o seu saque foi {valor} e o seu saldo atual é {self.saldo}"
+        
+def atendimento(pessoa, conta):
+    op=int(input("Digite sua opção: "))
+    if op==1:
+        valor=float(input("Digite o valor do saque: "))
+        print(conta.sacar(valor))
+    elif op==2:
+        valor=float(input("Digite o deposito: "))
+        print(conta.depositar(valor))
+    else:
+        print("indisponivel.")
+    print(pessoa.info())
+
+nome=input("Digite seu nome: ")
+idade=int(input("Digite sua idade: "))
+saldo=float(input("Digite seu saldo: "))
+p1=Pessoa(nome, idade)
+conta1 = Conta_bancaria(saldo)
+atendimento(p1, conta1)
+
+nome=input("Digite seu nome: ")
+idade=int(input("Digite sua idade: "))
+saldo=float(input("Digite seu saldo: "))
+p2=Pessoa(nome, idade)
+conta2=Conta_bancaria(saldo)
+atendimento(p2, conta2)
