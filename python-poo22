@@ -1,0 +1,16 @@
+class personagem():
+    def __init__(self, nome):
+        self.nome=nome
+        self.vida=100
+    def perder_vida(self):
+        self.vida-=10
+    def rec(self):
+        self.vida+=10
+    def info(self):
+        return {self.vida}
+    def __str__(self):
+        return f"{self.nome}, {self.vida}"
+
+p1=personagem("trindade")
+p1.perder_vida()
+print(p1)
