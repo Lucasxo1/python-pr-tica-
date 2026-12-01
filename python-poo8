@@ -1,0 +1,16 @@
+class Cachorro():
+    def falar(self):
+        return "auau"
+class Gato():
+    def falar(self):
+        return "miau"
+class Vaca():
+    def falar(self):
+        return "muuu"
+
+c1=Cachorro()
+g1=Gato()
+v1=Vaca()
+print(c1.falar())
+print(g1.falar())
+print(v1.falar())
