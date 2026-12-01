@@ -1,0 +1,23 @@
+class Jogo():
+    def __init__(self, nome):
+        self.nome=nome
+        self.vida=100
+        self.ataque=10
+    def receber_dano(self, a):
+        self.vida=self.vida-a
+    def curar(self, a):
+        self.vida=self.vida+a
+    def vivo_or_morto(self):
+        if self.vida>0:
+            return True
+        else:
+            return False
+    def __str__(self):
+        return f"{self.nome}, {self.vida}, {self.ataque}"
+
+perso=Jogo("trindade")
+perso.receber_dano(15)
+perso.receber_dano(15)
+perso.receber_dano(80)
+print(perso.vivo_or_morto())
+print(perso)
