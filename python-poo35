@@ -1,0 +1,40 @@
+class Playlist():
+    def __init__(self, usuario):
+        self.usuario=usuario
+        self.musica_lista=[
+    " Anjos(Venere vai Venus)", 
+    "garota de ipanema(tom jobim)", 
+    "alianca(Tribalistas)"
+    ,"Gatinha comunista(Vitroles)",
+    "Amado(Vanessa da Mata)",
+    "lana(Kamaitachi)"
+        ]
+    def __str__(self):
+        return f"o nome de usuário é {self.usario}e as suas musicas da playlist são: {self.musica_lista}"
+    def adicionar(self,V):
+        self.musica_lista.append(V)
+    def remover(self,V):
+        if V in self.musica_lista:
+            self.musica_lista.remove(V)
+        else:
+            print ("não encontrado.")
+
+op =int(input("Digite a opção: "))
+p1=Playlist("duda_lindinha_eh_tal ")
+while op!=0:
+    print("---o que deseja fazer---")
+    print("1-adicionar música")
+    print("2-remover musica")
+    print("3-consultar as musicas")
+    if op==1:
+        musica=input("adicionar a musica: ")
+        p1.adicionar(musica)
+    elif op==2:
+        musica=input("remover musica: ")
+        p1.remover(musica)
+    elif op==3:
+        print(p1)
+    else:
+        print("opção invalida. ")
+
+    op=int(input("continuar: 1-3: "))
