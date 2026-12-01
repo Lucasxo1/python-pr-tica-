@@ -1,0 +1,23 @@
+class Carro():
+    def __init__(self, modelo, cor):
+        self.modelo=modelo
+        self.cor=cor
+        self.veloc=0
+    def __str__(self):
+        return f"{self.modelo}, {self.cor}, {self.veloc}km"
+    def acelerar(self):
+        self.veloc=self.veloc+10
+        return f"acelerando com {self.veloc}km"
+    def frear(self):
+        if self.veloc<0:
+            return "erro"
+        else:
+            self.veloc=self.veloc-5
+            return f"freio eita"
+
+p1=Carro("carro", "azul")
+p1.acelerar()
+p1.acelerar()
+p1.acelerar()
+p1.frear()
+print(p1)
