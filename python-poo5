@@ -1,0 +1,16 @@
+class Dinheiro():
+    def pagar(self, valor):
+        return valor
+class Cartao():
+    def pagar(self, valor):
+        return valor+(valor*0.05)
+class Pix():
+    def pagar(self,valor):
+        return valor-(valor*0.10)
+
+d1=Dinheiro()
+c1=Cartao()
+p1=Pix()
+print(d1.pagar(1400))
+print(c1.pagar(1400))
+print(p1.pagar(1400))
