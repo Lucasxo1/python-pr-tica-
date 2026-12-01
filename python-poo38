@@ -1,0 +1,21 @@
+class Retangulo():
+    def __init__(self, largura, altura):
+        self.largura=largura
+        self.altura=altura
+    def area(self):
+        resultado=self.largura*self.altura
+        return resultado
+    def perimetro(self):
+        resultado=2*(self.largura+self.altura)
+        return resultado
+
+resp1=Retangulo()
+resp1.largura=float(input("qual é a largura DO SEU RETANGULO: "))
+resp1.altura=float(input("qual é a altura DO SEU RETANGULO: "))
+op =int(input("qual é a sua op: "))
+if op==1:
+    print(resp1.area())
+elif op==2:
+    print(resp1.perimetro())
+else:
+    print("indisponivel. ")
