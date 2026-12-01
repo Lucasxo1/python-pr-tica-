@@ -1,0 +1,20 @@
+class Produtos():
+    def __init__(self,nome):
+        self.nome=nome
+        self.estoque=0
+    def info(self):
+        return f"estoque atual {self.estoque}"
+    def repor(self, quant):
+        self.estoque+=quant
+        return self.estoque
+    def vender(self, quant):
+        if quant>self.estoque:
+            return"erro"
+        else:
+            self.estoque-=quant
+            return self.estoque
+
+p1=Produtos("lucas")
+p1.repor(20)
+p1.vender(10)
+print(p1.info())
