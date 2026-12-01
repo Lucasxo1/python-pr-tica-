@@ -1,0 +1,11 @@
+class lampada():
+    def __init__(self):
+        self.sit=False
+    def ligar(self):
+        self.sit=True
+    def desligar(self):
+        self.sit=False
+    def verificar(self):
+        return self.sit
+p1=lampada()
+print(p1.verificar())
