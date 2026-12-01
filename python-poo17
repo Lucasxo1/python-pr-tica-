@@ -1,0 +1,17 @@
+class Pessoa():
+    def __init__(self,idade):
+        self.__idade=idade
+
+    def consultar_idade(self):
+        return self.__idade
+
+    def alterar_idade(self,a):
+        if a>0:
+            self.__idade=a
+            return self.__idade
+        else:
+            return "INVALIDO"
+    
+p1=Pessoa(19)
+p1.alterar_idade(20)
+print(p1.consultar_idade())
