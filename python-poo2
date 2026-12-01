@@ -1,0 +1,15 @@
+class Violao():
+    def tocar(self):
+        return "prapra"
+class Piano():
+    def tocar(self):
+        return "pripripri"
+class Bateria():
+    def tocar(self):
+        return "tatatatata"
+p1=Violao()
+p2=Piano()
+p3=Bateria()
+print(p1.tocar())
+print(p2.tocar())
+print(p3.tocar())
