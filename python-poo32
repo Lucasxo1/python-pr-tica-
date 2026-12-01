@@ -1,0 +1,18 @@
+class Boletim():
+    def __init__(self, nome):
+        self.nome=nome
+        self.notas=[]
+    def adicionar_notas(self, n):
+        self.notas.append(n)
+    def media(self):
+        sum(self.notas)/len(self.notas)
+        return f" sua media é {sum(self.notas)/len(self.notas)}"
+    def sit(self):
+        if sum(self.notas)/len(self.notas)>=7.0:
+            return "aprovado"
+        elif sum(self.notas)/len(self.notas)>=5 and sum(self.notas)/len(self.notas)<=6.9:
+            return "recuperação"
+        else:
+            return "reprovado"
+    def __str__(self):
+        return f"o {self.nome}, ta com as notas {self.notas}, e com a media {sum(self.notas)/len(self.notas)}"
