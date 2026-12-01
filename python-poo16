@@ -1,0 +1,24 @@
+class Funcionario():
+    def __init__(self, nome, salario):
+        self.__nome = nome
+        self.__salario = salario
+    @property
+    def nome(self):
+        return self.__nome
+    @property
+    def salario(self):
+        return self.__salario
+
+    def saque(self, valor):
+        if valor <= self.__salario:
+            self.__salario -= valor
+            return self.__salario
+        else:
+            return "erro: saldo insuficiente"
+    def deposito(self, valor):
+        self.__salario += valor
+        return self.__salario
+
+cont1=Funcionario("João", 1000)
+print(cont1.nome)
+print(cont1.salario)
