@@ -1,0 +1,16 @@
+class Relogio():
+    def __init__(self, horas, min, seg):
+        self.horas=horas
+        self.min=min
+        self.seg=seg
+    def ajustar(self, a, b,c):
+        if 0 <= a < 24 and 0 <= b < 60 and 0 <= c < 60:
+            self.horas = a
+            self.min = b
+            self.seg = c
+        else:
+            return"invalido"
+    def mostrar(self):
+        return f"são {self.horas}:{self.min}:{self.seg}"
+    def __str__(self):
+        return f"são {self.horas}:{self.min}:{self.seg}"
