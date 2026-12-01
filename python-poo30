@@ -1,0 +1,19 @@
+class Veiculo():
+    def __init__(self, marca, modelo):
+        self.marca=marca
+        self.modelo=modelo
+        self.velocidade=50
+    def acelerar(self):
+        self.velocidade+=30
+    def frear(self):
+        self.velocidade-=20
+    def mostrar(self):
+        return f"velocidade atual{self.velocidade}km"
+    def __str__(self):
+        return f"{self.marca}, {self.modelo}, {self.velocidade}km"
+
+carro1=Veiculo("fiat", "uno")
+carro1.acelerar()
+carro1.acelerar()
+carro1.frear()
+print(carro1)
