@@ -1,0 +1,39 @@
+class Banco_interdaora():
+    def __init__(self):
+        self.nome=""
+        self.cpf=""
+        self.saldo_atual=0
+        self.saque=0
+        self.deposito=0
+    def info(self):
+        return f"as informações do usuario são nome: {self.nome}, e o seu cpf é {self.cpf}"
+    def mostra_saldo(self):
+        return f"seu saldo atual é de {self.saldo_atual}"
+    def depositar(self):
+        self.saldo_atual=self.saldo_atual+self.deposito
+        return f"você depositou {self.deposito}, seu saldo agora é {self.saldo_atual}"
+    def sacar(self):
+        if self.saque>self.saldo_atual:
+            return "erro, saque maior que o saldo atual da conta."
+        else:
+            self.saldo_atual=self.saldo_atual-self.saque
+            return f"você sacou {self.saque}, seu saldo atual é de {self.saldo_atual}"
+
+pessoa1=Banco_interdaora()
+pessoa1.nome=input("digite seu nome: ")
+pessoa1.cpf=input("Digite seu cpf: ")
+pessoa1.saldo_atual=float(input("Digite seu saldo atual: "))
+op = int(input("Digite a OPÇÃO que você quer: "))
+if op ==1:
+    print(pessoa1.info())
+    print(pessoa1.mostra_saldo())
+elif op ==2:
+    print(pessoa1.info())
+    pessoa1.deposito=float(input("Digite o valor do deposito: "))
+    print(pessoa1.depositar())
+elif op ==3:
+    print(pessoa1.info())
+    pessoa1.saque=float(input("Digite o valor do saque: "))
+    print(pessoa1.sacar())
+else:
+    print("erro. ")
