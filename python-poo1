@@ -1,0 +1,19 @@
+class Circulo():
+    def __init__(self, raio):
+        self.raio=raio
+    def calcular(self):
+        self.res=3.14*self.raio**2
+        return self.raio
+class Quadrado():
+    def __init__(self, lado):
+        self.lado=lado
+    def calcular(self):
+        self.res=self.lado*self.lado
+        return self.res
+class Retangulo():
+    def __init__(self, base, altura):
+        self.base=base
+        self.altura=altura
+    def calcular(self):
+        self.res=self.base*self.altura
+        return self.res
