@@ -1,0 +1,16 @@
+class Usuario():
+    def __init__(self, nome, senha):
+        self.nome=nome
+        self.senha=senha
+    def alterar_senha(self,a):
+        self.senha=a
+    def verificar(self,a):
+        if self.senha==a:
+            return "senha correta"
+        else:
+            return "senha incorreta"
+    def __str__(self):
+        return f"seu nome é {self.nome} e a sua senha é {self.senha}"
+
+user1=Usuario("Trindade", "123shozinho")
+print(user1.verificar("123colchas"))
